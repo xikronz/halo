@@ -1,0 +1,936 @@
+{
+ "aircraft carrier": [
+  "a grey aircraft carrier seen from the side on blue water, a long flat deck with a small tower"
+ ],
+ "airplane": [
+  "a blue airplane seen from the side, flying to the left, with wings and a tail fin",
+  "a red airplane seen from above, its wings spread and its nose pointing up"
+ ],
+ "alarm clock": [
+  "a red round alarm clock seen from the front, two bells on top and two small feet",
+  "a teal round alarm clock seen from the front, two bells on top and two small feet"
+ ],
+ "ambulance": [
+  "an ambulance seen from the side, pale with a red stripe and a red cross, two dark wheels"
+ ],
+ "angel": [
+  "an angel seen from the front, the whole figure in a pale blue robe, with two wings and a yellow halo"
+ ],
+ "ant": [
+  "a black ant seen from the side, its whole body of three round parts with six legs and two feelers"
+ ],
+ "anvil": [
+  "a dark grey anvil seen from the side, standing on a brown wooden block"
+ ],
+ "apple": [
+  "a red apple seen from the side, with a brown stem and one green leaf",
+  "a green apple seen from the side, with a brown stem and one leaf"
+ ],
+ "asparagus": [
+  "three green asparagus spears standing upright side by side, their tips at the top"
+ ],
+ "backpack": [
+  "a blue backpack seen from the front, with a front pocket and two straps",
+  "a red backpack seen from the front, with a front pocket and two straps"
+ ],
+ "barn": [
+  "a red barn seen from the front, with a big brown double door and a dark roof"
+ ],
+ "baseball": [
+  "a baseball seen from the front, a pale ball with two curved rows of red stitches"
+ ],
+ "baseball bat": [
+  "a brown wooden baseball bat lying diagonally, its thick end at the upper right"
+ ],
+ "basketball": [
+  "an orange basketball seen from the front, with dark curved lines"
+ ],
+ "bat": [
+  "a dark purple bat seen from the front, its whole body with both wings spread wide"
+ ],
+ "bathtub": [
+  "a pale blue bathtub seen from the side, standing on four small feet, with a tap at the left end"
+ ],
+ "bed": [
+  "a bed seen from the side, a blue blanket and a pale pillow at the left, on a brown frame with two short legs",
+  "a bed seen from the side, a red blanket and a pale pillow at the left, on a brown frame with two short legs"
+ ],
+ "bee": [
+  "a bee seen from the side, a yellow body with black stripes and two pale blue wings"
+ ],
+ "bench": [
+  "a brown wooden park bench seen from the front, with a back rest and four legs"
+ ],
+ "binoculars": [
+  "dark grey binoculars seen from above, two tubes side by side with a pale blue lens at the end of each"
+ ],
+ "bird": [
+  "a small blue bird seen from the side, its whole body, standing on a brown twig",
+  "a small red bird seen from the side, its whole body, standing on a brown twig"
+ ],
+ "boomerang": [
+  "a brown boomerang seen from above, a bent V shape with a darker stripe near each end"
+ ],
+ "bottlecap": [
+  "a red bottle cap seen from above, a round cap with a wavy edge"
+ ],
+ "bowtie": [
+  "a red bow tie seen from the front",
+  "a dark blue bow tie seen from the front"
+ ],
+ "bracelet": [
+  "a bracelet seen from above, a ring of round beads in pink, yellow and teal"
+ ],
+ "bread": [
+  "a loaf of bread seen from the side, golden brown with three cuts across the top"
+ ],
+ "bridge": [
+  "a bridge seen from the side, a brown arch over blue water"
+ ],
+ "broccoli": [
+  "a head of broccoli seen from the side, a round green top on a pale green stalk"
+ ],
+ "broom": [
+  "a broom standing upright, a brown handle with yellow bristles at the bottom"
+ ],
+ "bucket": [
+  "a red bucket seen from the side, with a thin dark handle arching over the top",
+  "a blue bucket seen from the side, with a thin dark handle arching over the top"
+ ],
+ "cactus": [
+  "a green cactus with two arms, seen from the side, standing in a terracotta pot"
+ ],
+ "cake": [
+  "a round cake seen from the side on a plate, pink icing on top with a red cherry"
+ ],
+ "calculator": [
+  "a calculator seen from the front, a pale blue screen at the top and rows of small coloured buttons below, with a thin dark grey outline around them"
+ ],
+ "camel": [
+  "a camel seen from the side, its whole body with two humps, sandy brown, standing"
+ ],
+ "camera": [
+  "a camera seen from the front, a grey body painted around a round pale blue lens in the middle, with a small yellow flash at the top"
+ ],
+ "campfire": [
+  "a campfire seen from the side, crossed brown logs with red and yellow flames above"
+ ],
+ "canoe": [
+  "a red canoe seen from the side on blue water, with one paddle"
+ ],
+ "car": [
+  "a red car seen from the side, with two dark wheels and two unpainted windows",
+  "a blue car seen from the side, with two dark wheels and two unpainted windows",
+  "a yellow car seen from the side, with two dark wheels and two unpainted windows"
+ ],
+ "carrot": [
+  "an orange carrot lying diagonally, its point at the lower left and green leaves at the upper right"
+ ],
+ "castle": [
+  "a grey castle seen from the front, two towers with pointed red roofs and a brown gate in the middle"
+ ],
+ "cat": [
+  "a ginger cat seen from the side, its whole body, sitting with its tail curled around",
+  "the head of a grey cat seen from the front, with pointed ears, green eyes and whiskers"
+ ],
+ "ceiling fan": [
+  "a ceiling fan seen from below, four brown blades around a round yellow lamp"
+ ],
+ "cello": [
+  "a brown cello standing upright, seen from the front, with four strings and a dark neck"
+ ],
+ "cell phone": [
+  "a cell phone standing upright, seen from the front, a tall pale blue screen with a thin dark grey border around it"
+ ],
+ "church": [
+  "a church seen from the front, pale walls, a brown door and a tall steeple with a cross on top"
+ ],
+ "clarinet": [
+  "a black clarinet lying diagonally, with small pale keys along it and its bell at the lower left"
+ ],
+ "clock": [
+  "a round wall clock seen from the front, a blue rim and two dark hands",
+  "a round wall clock seen from the front, a red rim and two dark hands"
+ ],
+ "cloud": [
+  "a single pale blue cloud with a puffy outline"
+ ],
+ "coffee cup": [
+  "a red coffee cup on a saucer, seen from the side, its handle on the right, with steam above",
+  "a teal coffee cup on a saucer, seen from the side, its handle on the right, with steam above"
+ ],
+ "compass": [
+  "a round compass seen from above, a brown rim and a needle that is red at one end"
+ ],
+ "computer": [
+  "a desktop computer seen from the front, a pale blue screen with a dark grey border around it, on a stand, with a grey keyboard below"
+ ],
+ "cookie": [
+  "a round cookie seen from above, golden brown with dark chocolate chips"
+ ],
+ "cow": [
+  "a cow seen from the side, its whole body, pale with black patches, standing on four legs"
+ ],
+ "crayon": [
+  "a red crayon lying diagonally, its point at the upper right, with a darker paper wrapper",
+  "a blue crayon lying diagonally, its point at the upper right, with a darker paper wrapper"
+ ],
+ "crown": [
+  "a yellow crown seen from the front, five points with a red jewel in the middle"
+ ],
+ "cruise ship": [
+  "a cruise ship seen from the side on blue water, a pale hull with rows of small windows and a red funnel"
+ ],
+ "dishwasher": [
+  "a dishwasher seen from the front, a pale grey box with a dark handle and a row of buttons at the top"
+ ],
+ "diving board": [
+  "a diving board seen from the side, a pale blue board on a grey stand over blue water"
+ ],
+ "dolphin": [
+  "a blue-grey dolphin seen from the side, its whole body, leaping over blue water"
+ ],
+ "donut": [
+  "a donut seen from above, pink icing with coloured sprinkles and a hole in the middle",
+  "a donut seen from above, chocolate brown icing with pale sprinkles and a hole in the middle"
+ ],
+ "door": [
+  "a red door seen from the front, with four panels and a round yellow knob",
+  "a green door seen from the front, with four panels and a round yellow knob"
+ ],
+ "dresser": [
+  "a brown wooden dresser seen from the front, three wide drawers with round knobs"
+ ],
+ "drill": [
+  "a power drill seen from the side, a teal body with a dark handle, its bit pointing to the right"
+ ],
+ "drums": [
+  "a drum kit seen from the front, a big red bass drum, two smaller drums and two yellow cymbals"
+ ],
+ "duck": [
+  "a yellow duck seen from the side, its whole body, with an orange beak, swimming on blue water"
+ ],
+ "dumbbell": [
+  "a dark grey dumbbell seen from the side, lying level, a bar with a round weight at each end"
+ ],
+ "elephant": [
+  "a grey elephant seen from the side, its whole body, with a long trunk and a big ear"
+ ],
+ "envelope": [
+  "a pale envelope seen from the front, closed, its flap a V shape, with a small red stamp"
+ ],
+ "eraser": [
+  "a pink eraser lying diagonally, a small block with a blue paper band"
+ ],
+ "eyeglasses": [
+  "eyeglasses seen from the front, two round unpainted lenses, each with a thin dark outline, joined by a short bridge"
+ ],
+ "face": [
+  "a smiling human face seen from the front, with brown hair, two eyes, a nose and a mouth"
+ ],
+ "fan": [
+  "a standing electric fan seen from the front, a round teal cage with blades inside, on a stand"
+ ],
+ "feather": [
+  "a single blue feather standing diagonally, its quill at the bottom"
+ ],
+ "fence": [
+  "a brown wooden picket fence seen from the front, five pointed boards joined by two rails"
+ ],
+ "fire hydrant": [
+  "a red fire hydrant seen from the front, standing on the ground"
+ ],
+ "fireplace": [
+  "a brick fireplace seen from the front, red-brown bricks with yellow and red flames inside"
+ ],
+ "firetruck": [
+  "a red fire truck seen from the side, with a grey ladder on top and two dark wheels"
+ ],
+ "fish": [
+  "an orange fish seen from the side, its whole body, swimming to the left",
+  "a blue fish seen from the side, its whole body, swimming to the left"
+ ],
+ "flamingo": [
+  "a pink flamingo seen from the side, its whole body, standing on one long thin leg"
+ ],
+ "flashlight": [
+  "a yellow flashlight seen from the side, pointing to the right, with a pale beam of light"
+ ],
+ "flip flops": [
+  "a pair of flip flops seen from above, side by side, teal with pink straps"
+ ],
+ "floor lamp": [
+  "a floor lamp seen from the side, a tall thin brown pole with a yellow shade on top"
+ ],
+ "flower": [
+  "a single red flower seen from the front, five petals around a yellow centre, on a green stem with two leaves",
+  "a single purple flower seen from the front, five petals around a yellow centre, on a green stem with two leaves"
+ ],
+ "flying saucer": [
+  "a flying saucer seen from the side, a grey disc with a pale blue dome and three yellow lights"
+ ],
+ "fork": [
+  "a grey fork standing upright, seen from the front, four prongs at the top"
+ ],
+ "frying pan": [
+  "a frying pan seen from above, a fried egg with a yellow yolk in the middle and a dark grey ring for the pan around it, its handle pointing to the right"
+ ],
+ "garden hose": [
+  "a green garden hose seen from above, coiled in a ring, with a yellow nozzle"
+ ],
+ "giraffe": [
+  "a giraffe seen from the side, its whole body, yellow with brown patches, with a long neck, standing"
+ ],
+ "grapes": [
+  "a bunch of green grapes hanging from a brown stem, with one leaf"
+ ],
+ "guitar": [
+  "a brown acoustic guitar standing upright, seen from the front, with a round sound hole"
+ ],
+ "hammer": [
+  "a hammer lying diagonally, a brown wooden handle and a dark grey head at the upper right"
+ ],
+ "headphones": [
+  "red headphones seen from the front, a band arching over two round ear cups",
+  "blue headphones seen from the front, a band arching over two round ear cups"
+ ],
+ "hedgehog": [
+  "a hedgehog seen from the side, its whole body, brown spines and a pale face, walking to the left"
+ ],
+ "helicopter": [
+  "a red helicopter seen from the side, flying, with a rotor on top and a tail"
+ ],
+ "helmet": [
+  "a blue bicycle helmet seen from the side, with a dark strap",
+  "a red bicycle helmet seen from the side, with a dark strap"
+ ],
+ "hockey puck": [
+  "a black hockey puck seen from slightly above, a flat thick disc"
+ ],
+ "hockey stick": [
+  "a brown hockey stick standing diagonally, its blade at the bottom, with a black puck beside it"
+ ],
+ "horse": [
+  "a brown horse seen from the side, its whole body, with a dark mane and tail, standing"
+ ],
+ "hot air balloon": [
+  "a hot air balloon seen from the side, a big balloon with red and yellow stripes and a small brown basket below"
+ ],
+ "hot dog": [
+  "a hot dog seen from the side, a red sausage in a golden bun with a wavy yellow line of mustard"
+ ],
+ "hot tub": [
+  "a round wooden hot tub seen from the side, standing on the ground, brown planks with blue water and steam at the top"
+ ],
+ "hourglass": [
+  "an hourglass seen from the front, yellow sand in its two glass bulbs, with a brown bar at the top and at the bottom"
+ ],
+ "house": [
+  "a house seen from the front, pale yellow walls, a red roof, a brown door and two windows",
+  "a house seen from the front, pale blue walls, a dark roof, a red door and two windows"
+ ],
+ "house plant": [
+  "a house plant seen from the side, big green leaves in a blue pot"
+ ],
+ "ice cream": [
+  "an ice cream cone seen from the front, a pink scoop on a brown waffle cone"
+ ],
+ "kangaroo": [
+  "a kangaroo seen from the side, its whole body, brown, standing upright on its hind legs with a long tail"
+ ],
+ "key": [
+  "a yellow key lying level, seen from above, its round head at the left and its teeth at the right"
+ ],
+ "keyboard": [
+  "a computer keyboard seen from above, a pale grey slab with rows of small darker grey keys"
+ ],
+ "ladder": [
+  "a brown wooden ladder standing upright, seen from the front, two rails and six rungs"
+ ],
+ "lantern": [
+  "a lantern hanging from a hook at the top, a yellow light in the middle with a thin dark frame painted around it"
+ ],
+ "leaf": [
+  "a single green leaf seen from above, with a stem and veins",
+  "a single orange autumn leaf seen from above, with a stem and veins"
+ ],
+ "lighthouse": [
+  "a lighthouse seen from the side, a tall tower with red and pale stripes and a yellow light on top, on a rock"
+ ],
+ "lightning": [
+  "a yellow lightning bolt, a zigzag coming down from a dark grey cloud"
+ ],
+ "lion": [
+  "a lion seen from the side, its whole body, golden with a brown mane, standing",
+  "the head of a lion seen from the front, a golden face in a big brown mane"
+ ],
+ "lipstick": [
+  "a lipstick standing upright, seen from the side, a red tip in a black tube"
+ ],
+ "lobster": [
+  "a red lobster seen from above, its whole body, two big claws at the top"
+ ],
+ "lollipop": [
+  "a lollipop seen from the front, a round red candy with a spiral, on a pale stick",
+  "a lollipop seen from the front, a round teal candy with a spiral, on a pale stick"
+ ],
+ "mailbox": [
+  "a blue mailbox on a brown post, seen from the side, with a small red flag",
+  "a red mailbox on a brown post, seen from the side, with a small yellow flag"
+ ],
+ "marker": [
+  "a green marker pen lying diagonally, its cap at the upper right"
+ ],
+ "megaphone": [
+  "a red megaphone seen from the side, its wide end pointing to the right"
+ ],
+ "mermaid": [
+  "a mermaid seen from the front, the whole figure, with long hair and a green fish tail"
+ ],
+ "microphone": [
+  "a microphone standing upright, seen from the front, a grey round head on a black handle"
+ ],
+ "microwave": [
+  "a microwave oven seen from the front, a pale grey box with a darker window at the left and small buttons at the right"
+ ],
+ "monkey": [
+  "a brown monkey seen from the front, its whole body, sitting, with a pale face and a long curled tail"
+ ],
+ "moon": [
+  "a yellow crescent moon, its two points turned to the right"
+ ],
+ "mosquito": [
+  "a mosquito seen from the side, a thin dark body, long thin legs and two pale blue wings"
+ ],
+ "motorbike": [
+  "a red motorbike seen from the side, with two dark wheels, pointing to the left"
+ ],
+ "mountain": [
+  "a mountain seen from the side, a grey-blue peak with a pale top and green ground below"
+ ],
+ "mouse": [
+  "a grey mouse seen from the side, its whole body, with round pink ears and a long thin tail"
+ ],
+ "mug": [
+  "a red mug seen from the side, its handle on the right",
+  "a blue mug seen from the side, its handle on the right",
+  "a yellow mug seen from the side, its handle on the right"
+ ],
+ "mushroom": [
+  "a mushroom seen from the side, a red cap with pale dots on a pale stalk"
+ ],
+ "nail": [
+  "a grey metal nail standing diagonally, its flat head at the top and its point at the bottom"
+ ],
+ "necklace": [
+  "a necklace seen from the front, a U of small beads with a red heart hanging in the middle"
+ ],
+ "octopus": [
+  "an octopus seen from the front, a round purple head with eight curling arms below"
+ ],
+ "oven": [
+  "an oven seen from the front, a grey box with a dark glass door and four knobs at the top"
+ ],
+ "owl": [
+  "a brown owl seen from the front, its whole body, with big round yellow eyes, sitting on a branch"
+ ],
+ "paint can": [
+  "an open paint can seen from the side, a grey can with blue paint dripping down its side"
+ ],
+ "palm tree": [
+  "a palm tree seen from the side, a curved brown trunk with long green leaves at the top"
+ ],
+ "panda": [
+  "a panda seen from the front, its whole body, sitting, pale with black ears, eye patches, arms and legs"
+ ],
+ "paper clip": [
+  "a grey paper clip seen from above, lying diagonally"
+ ],
+ "parachute": [
+  "a parachute seen from the side, a red and yellow canopy with thin lines down to a small figure"
+ ],
+ "parrot": [
+  "a parrot seen from the side, its whole body, red with blue and yellow wings, sitting on a perch"
+ ],
+ "peanut": [
+  "a peanut in its shell seen from the side, a pale brown shape with a narrow waist"
+ ],
+ "peas": [
+  "an open green pea pod lying level, seen from above, with five round peas in a row"
+ ],
+ "pencil": [
+  "a yellow pencil lying diagonally, its dark point at the lower left and a pink eraser at the upper right"
+ ],
+ "piano": [
+  "an upright piano seen from the front, brown wood with a row of pale and black keys"
+ ],
+ "picture frame": [
+  "a picture frame seen from the front, a small landscape of green hills under a pale blue sky with a yellow sun, and a brown border painted around it"
+ ],
+ "pliers": [
+  "pliers seen from above, grey metal jaws at the top and two red handles below"
+ ],
+ "police car": [
+  "a police car seen from the side, dark blue with an unpainted pale door, two dark wheels, and a red and a blue light on the roof"
+ ],
+ "popsicle": [
+  "a popsicle seen from the front, pink ice on a pale wooden stick",
+  "a popsicle seen from the front, orange ice on a pale wooden stick"
+ ],
+ "potato": [
+  "a brown potato seen from the side, a lumpy oval with a few dark spots"
+ ],
+ "raccoon": [
+  "a raccoon seen from the front, its whole body, grey with a black mask and a striped tail"
+ ],
+ "radio": [
+  "a radio seen from the front, a red box with a round speaker, two knobs and an antenna"
+ ],
+ "rainbow": [
+  "a rainbow seen from the front, an arch of red, yellow, green, blue and purple bands with a small cloud at each end"
+ ],
+ "rake": [
+  "a garden rake standing upright, a brown handle with a row of grey teeth at the bottom"
+ ],
+ "remote control": [
+  "a remote control standing upright, seen from the front, a tall pale grey shape with rows of small red, yellow and blue buttons"
+ ],
+ "roller coaster": [
+  "a roller coaster seen from the side, a red track going up and down over a hill on thin supports, with one small car"
+ ],
+ "rollerskates": [
+  "a roller skate seen from the side, a teal boot with four yellow wheels"
+ ],
+ "sailboat": [
+  "a sailboat seen from the side on blue water, a brown hull and two pale sails, one with a red stripe"
+ ],
+ "sandwich": [
+  "a sandwich seen from the side, two slices of bread with green lettuce, red tomato and yellow cheese between"
+ ],
+ "saw": [
+  "a hand saw seen from the side, lying level, a grey blade with teeth along the bottom and a brown handle at the right"
+ ],
+ "saxophone": [
+  "a yellow saxophone seen from the side, standing upright, its bell curving up at the bottom"
+ ],
+ "school bus": [
+  "a yellow school bus seen from the side, with a row of unpainted windows and two dark wheels"
+ ],
+ "scissors": [
+  "scissors seen from above, open, two grey blades pointing up and two red handles at the bottom"
+ ],
+ "scorpion": [
+  "a brown scorpion seen from above, its whole body, two claws in front and its tail curled over"
+ ],
+ "sea turtle": [
+  "a sea turtle seen from above, its whole body, a green shell and four flippers, swimming"
+ ],
+ "see saw": [
+  "a see saw seen from the side, a red plank tilted on a grey stand, on green ground"
+ ],
+ "shark": [
+  "a grey shark seen from the side, its whole body, swimming to the left, with a pale belly"
+ ],
+ "shoe": [
+  "a red sneaker seen from the side, pointing to the left, with pale laces and a pale sole",
+  "a blue sneaker seen from the side, pointing to the left, with pale laces and a pale sole"
+ ],
+ "shorts": [
+  "blue shorts seen from the front, laid flat",
+  "red shorts seen from the front, laid flat"
+ ],
+ "shovel": [
+  "a shovel standing upright, seen from the front, a brown handle and a grey blade at the bottom"
+ ],
+ "sink": [
+  "a bathroom sink seen from the front, a pale blue basin with a grey tap in the middle"
+ ],
+ "skateboard": [
+  "a skateboard seen from the side, a red deck curved up at both ends, on two pairs of dark wheels"
+ ],
+ "skyscraper": [
+  "a tall skyscraper seen from the front, pale blue-grey with many rows of small darker windows"
+ ],
+ "smiley face": [
+  "a yellow smiley face seen from the front, a round face with two dark eyes and a curved smile"
+ ],
+ "snail": [
+  "a snail seen from the side, its whole body, with a brown spiral shell, moving to the left"
+ ],
+ "snake": [
+  "a green snake seen from above, its whole body in an S curve, its head at the upper left"
+ ],
+ "snorkel": [
+  "a diving mask and snorkel seen from the front, a teal mask with a yellow tube at the right side"
+ ],
+ "snowflake": [
+  "a pale blue snowflake seen from the front, six arms with small branches"
+ ],
+ "snowman": [
+  "a snowman seen from the front, three stacked balls outlined in pale blue, an orange carrot nose, a red scarf and a black hat"
+ ],
+ "speedboat": [
+  "a red speedboat seen from the side, racing to the left on blue water with spray behind it"
+ ],
+ "spider": [
+  "a black spider seen from above, its whole body with eight bent legs"
+ ],
+ "stairs": [
+  "a staircase seen from the side, five brown steps going up to the right"
+ ],
+ "star": [
+  "a yellow five-pointed star seen from the front"
+ ],
+ "steak": [
+  "a raw steak seen from above, red meat with a pale rim of fat and a small bone"
+ ],
+ "stop sign": [
+  "a stop sign seen from the front, a red octagon on a grey post"
+ ],
+ "stove": [
+  "a kitchen stove seen from the front, a grey box with four dark burners on top and an oven door below"
+ ],
+ "streetlight": [
+  "a street light seen from the side, a tall grey pole curving over at the top to a yellow lamp"
+ ],
+ "submarine": [
+  "a yellow submarine seen from the side, under blue water, with round windows and a periscope on top"
+ ],
+ "sun": [
+  "a yellow sun seen from the front, a round disc with short orange rays all around"
+ ],
+ "swan": [
+  "a swan seen from the side, its whole body, outlined in pale grey with an orange beak, swimming on blue water"
+ ],
+ "sweater": [
+  "a red sweater seen from the front, laid flat, its two sleeves spread",
+  "a green sweater seen from the front, laid flat, its two sleeves spread"
+ ],
+ "swing set": [
+  "a swing set seen from the front, a red frame with two swings hanging on thin lines"
+ ],
+ "table": [
+  "a brown wooden table seen from the side, a flat top on four legs"
+ ],
+ "teapot": [
+  "a blue teapot seen from the side, its spout on the left and its handle on the right, with a round lid",
+  "a yellow teapot seen from the side, its spout on the left and its handle on the right, with a round lid"
+ ],
+ "teddy-bear": [
+  "a brown teddy bear seen from the front, its whole body, sitting, with round ears and a pale belly"
+ ],
+ "telephone": [
+  "a red old telephone seen from the front, the handset lying across the top and a round dial in the middle"
+ ],
+ "television": [
+  "a television seen from the front, a pale blue screen with a dark grey border around it, on two small feet"
+ ],
+ "tennis racquet": [
+  "a tennis racquet standing upright, seen from the front, a red frame with a grid of strings, and a yellow ball beside it"
+ ],
+ "tent": [
+  "an orange camping tent seen from the front, a triangle with an open flap, on green ground",
+  "a teal camping tent seen from the front, a triangle with an open flap, on green ground"
+ ],
+ "toaster": [
+  "a toaster seen from the side, a red box with two slices of golden toast sticking out of the top"
+ ],
+ "toilet": [
+  "a toilet seen from the side, pale blue-grey, with a tank at the back and the seat down"
+ ],
+ "tooth": [
+  "a single tooth seen from the front, outlined in pale blue, with two roots at the bottom"
+ ],
+ "toothbrush": [
+  "a blue toothbrush lying level, seen from the side, its pale bristles at the left end pointing up"
+ ],
+ "toothpaste": [
+  "a tube of toothpaste lying level, seen from the side, a pale tube with a blue stripe and a red cap at the left"
+ ],
+ "tractor": [
+  "a green tractor seen from the side, a big dark wheel at the back and a small one in front"
+ ],
+ "traffic light": [
+  "a traffic light seen from the front, three round lights in a column, red at the top, yellow in the middle, green at the bottom, with a thin dark grey outline around them, on a grey post"
+ ],
+ "tree": [
+  "a tree seen from the side, a round green crown on a brown trunk"
+ ],
+ "trombone": [
+  "a yellow trombone seen from the side, lying level, with a long slide and its bell at the right"
+ ],
+ "truck": [
+  "a blue truck seen from the side, a cab at the left and a long box behind it, with dark wheels",
+  "a red truck seen from the side, a cab at the left and a long box behind it, with dark wheels"
+ ],
+ "trumpet": [
+  "a yellow trumpet seen from the side, lying level, its bell at the right and three valves on top"
+ ],
+ "t-shirt": [
+  "a red t-shirt seen from the front, laid flat, with short sleeves",
+  "a teal t-shirt seen from the front, laid flat, with short sleeves"
+ ],
+ "umbrella": [
+  "an open red umbrella seen from the side, with a curved brown handle",
+  "an open blue umbrella seen from the side, with a curved brown handle"
+ ],
+ "van": [
+  "a teal van seen from the side, with two unpainted windows and two dark wheels"
+ ],
+ "vase": [
+  "a blue vase seen from the side, with a narrow neck, holding three red flowers",
+  "a yellow vase seen from the side, with a narrow neck, holding three pink flowers"
+ ],
+ "washing machine": [
+  "a washing machine seen from the front, a pale grey box with a round dark window and two knobs at the top"
+ ],
+ "watermelon": [
+  "a whole watermelon seen from the side, a big green oval with darker green stripes"
+ ],
+ "waterslide": [
+  "a water slide seen from the side, a blue slide curving down from a tower with a ladder into a pool"
+ ],
+ "whale": [
+  "a blue whale seen from the side, its whole body, with a pale belly and a spout of water above its head"
+ ],
+ "wheel": [
+  "a wheel seen from the front, a thick dark grey ring for the tyre around an unpainted middle with a small grey hub and five thin grey spokes"
+ ],
+ "windmill": [
+  "a windmill seen from the front, a pale brown tower with four long blades in a cross"
+ ],
+ "wine bottle": [
+  "a dark green wine bottle standing upright, seen from the side, with a pale label"
+ ],
+ "wine glass": [
+  "a wine glass seen from the side, a thin stem and a bowl half full of red wine"
+ ],
+ "wristwatch": [
+  "a wristwatch seen from the front, a round pale face with two hands on a brown strap"
+ ],
+ "zebra": [
+  "a zebra seen from the side, its whole body, pale with black stripes, standing"
+ ],
+ "banana": [
+  "a yellow banana seen from the side, curved like a smile, with a brown tip at each end"
+ ],
+ "basket": [
+  "a brown woven basket seen from the side, with a handle arching over the top"
+ ],
+ "bear": [
+  "a brown bear seen from the side, its whole body, standing on four legs"
+ ],
+ "belt": [
+  "a brown belt seen from above, coiled in a loop, with a yellow buckle"
+ ],
+ "bicycle": [
+  "a red bicycle seen from the side, with two thin dark wheels, pointing to the left"
+ ],
+ "blackberry": [
+  "a blackberry seen from the side, a cluster of dark purple beads with a green stem on top"
+ ],
+ "book": [
+  "a closed red book seen from the front, standing upright, with a yellow band across its cover"
+ ],
+ "bulldozer": [
+  "a yellow bulldozer seen from the side, with a dark track below and a blade in front at the left"
+ ],
+ "bus": [
+  "a red bus seen from the side, with a row of unpainted windows and two dark wheels"
+ ],
+ "bush": [
+  "a round green bush seen from the side, on brown ground, with a few small red berries"
+ ],
+ "butterfly": [
+  "a butterfly seen from above, its wings spread, orange with a thin dark edge, with a thin dark body between them"
+ ],
+ "chair": [
+  "a brown wooden chair seen from the side, with a back rest at the left and four legs"
+ ],
+ "chandelier": [
+  "a chandelier hanging from the ceiling, a yellow frame with five candles in a row"
+ ],
+ "cooler": [
+  "a blue cooler box seen from the front, with a pale lid and a handle on top"
+ ],
+ "couch": [
+  "a teal couch seen from the front, with two seat cushions, a back and two arms"
+ ],
+ "crab": [
+  "a red crab seen from above, its whole body, two big claws raised and eight legs"
+ ],
+ "crocodile": [
+  "a green crocodile seen from the side, its whole body, its long snout to the left, on short legs"
+ ],
+ "cup": [
+  "a pale blue cup without a handle, seen from the side"
+ ],
+ "diamond": [
+  "a pale blue cut diamond seen from the side, a wide top narrowing to a point at the bottom"
+ ],
+ "dragon": [
+  "a green dragon seen from the side, its whole body, with wings, a long tail and a red flame from its mouth"
+ ],
+ "golf club": [
+  "a golf club standing diagonally, a thin grey shaft with its head at the bottom, and a small ball beside it"
+ ],
+ "hamburger": [
+  "a hamburger seen from the side, a golden bun with a brown patty, green lettuce, red tomato and yellow cheese"
+ ],
+ "hand": [
+  "an open hand seen from the front, the palm with five spread fingers"
+ ],
+ "harp": [
+  "a yellow harp seen from the side, standing upright, a curved frame with many strings"
+ ],
+ "hat": [
+  "a brown hat seen from the side, with a wide brim and a red band"
+ ],
+ "jacket": [
+  "a blue jacket seen from the front, laid flat, with long sleeves, a collar and a zip"
+ ],
+ "laptop": [
+  "an open laptop seen from the front, a pale blue screen with a grey border around it, above a grey keyboard with rows of small darker keys"
+ ],
+ "onion": [
+  "an onion seen from the side, a round purple bulb with a pointed top and small roots below"
+ ],
+ "paintbrush": [
+  "a paintbrush lying diagonally, a brown handle with red paint on its bristles at the upper right"
+ ],
+ "pants": [
+  "blue trousers seen from the front, laid flat, with two long legs"
+ ],
+ "penguin": [
+  "a penguin seen from the front, its whole body, an unpainted pale belly with black painted around it, and an orange beak and feet"
+ ],
+ "pickup truck": [
+  "a red pickup truck seen from the side, a cab in front and an open bed behind, with two dark wheels"
+ ],
+ "pig": [
+  "a pink pig seen from the side, its whole body, with a curly tail, standing"
+ ],
+ "pillow": [
+  "a pale blue pillow seen from the front, a soft rectangle with puffed corners"
+ ],
+ "pineapple": [
+  "a pineapple standing upright, seen from the side, a yellow body with a criss-cross pattern and green leaves on top"
+ ],
+ "pizza": [
+  "a slice of pizza seen from above, a triangle with yellow cheese, red slices of sausage and a brown crust"
+ ],
+ "purse": [
+  "a pink handbag seen from the front, with a flap, a yellow clasp and a short handle"
+ ],
+ "rhinoceros": [
+  "a grey rhinoceros seen from the side, its whole body, with a horn on its nose, standing"
+ ],
+ "screwdriver": [
+  "a screwdriver lying diagonally, a red handle and a grey shaft pointing to the upper right"
+ ],
+ "sheep": [
+  "a sheep seen from the side, its whole body, a fluffy pale grey coat with a dark face and legs"
+ ],
+ "sleeping bag": [
+  "a green sleeping bag seen from above, lying diagonally, with a pale pillow end"
+ ],
+ "soccer ball": [
+  "a soccer ball seen from the front, pale with black patches"
+ ],
+ "sock": [
+  "a red sock seen from the side, with pale stripes at the top"
+ ],
+ "squirrel": [
+  "a squirrel seen from the side, its whole body, red-brown with a big bushy tail, sitting and holding a nut"
+ ],
+ "stereo": [
+  "a stereo seen from the front, a pale grey box with two round dark speakers and a row of small buttons between them"
+ ],
+ "string bean": [
+  "three green string beans lying side by side diagonally"
+ ],
+ "suitcase": [
+  "a brown suitcase seen from the front, standing upright, with a handle on top and two straps"
+ ],
+ "tiger": [
+  "a tiger seen from the side, its whole body, orange with black stripes, walking to the left"
+ ],
+ "train": [
+  "a steam train seen from the side, a red engine with a black chimney and smoke, pulling one blue wagon"
+ ],
+ "violin": [
+  "a brown violin standing upright, seen from the front, with four strings and a dark neck"
+ ],
+ "strawberry": [
+  "a red strawberry seen from the side, its green leaves on top and its tip pointing down, with small pale seeds"
+ ],
+ "blueberry": [
+  "a single blueberry seen from the side, a round blue berry with a small dark crown at the top"
+ ],
+ "mango": [
+  "a mango seen from the side, yellow turning red on one cheek, with a short stem"
+ ],
+ "pear": [
+  "a green pear standing upright, seen from the side, with a brown stem"
+ ],
+ "orange": [
+  "an orange seen from the side, a round orange fruit with a small green leaf on top"
+ ],
+ "pair of cherries": [
+  "a pair of red cherries hanging from two thin stems joined at the top"
+ ],
+ "fig": [
+  "a purple fig seen from the side, wide at the bottom and narrow at the stem"
+ ],
+ "peach": [
+  "a peach seen from the side, pink and yellow, with a crease down the middle and one green leaf"
+ ],
+ "lemon": [
+  "a yellow lemon lying on its side, with a pointed tip at each end"
+ ],
+ "slice of watermelon": [
+  "a triangular slice of watermelon seen from the side, a red wedge with its point at the top and a few black seeds, on a curved green rind along its bottom edge"
+ ],
+ "bunch of grapes": [
+  "a bunch of purple grapes hanging from a brown stem, with one green leaf"
+ ],
+ "tulip": [
+  "a red tulip seen from the side, a cup of petals on a tall green stem with two long leaves"
+ ],
+ "four-leaf clover": [
+  "a green four-leaf clover seen from above, four heart-shaped leaves on a thin stem"
+ ],
+ "potted plant": [
+  "a potted plant seen from the side, green leaves in a terracotta pot"
+ ],
+ "candle": [
+  "a lit candle standing upright, seen from the side, a pale pink candle with a yellow flame"
+ ],
+ "teacup": [
+  "a blue teacup on a saucer, seen from the side, its handle on the right"
+ ],
+ "birthday cake": [
+  "a birthday cake seen from the side, two tiers with pink icing and three lit candles on top"
+ ],
+ "light bulb": [
+  "a light bulb seen from the front, a pale yellow glass bulb above a grey screw base"
+ ],
+ "frog": [
+  "a green frog seen from the front, its whole body, sitting, with big round eyes"
+ ],
+ "rabbit": [
+  "a rabbit seen from the side, its whole body, pale brown, sitting, with long upright ears"
+ ],
+ "goldfish": [
+  "an orange goldfish seen from the side, its whole body, swimming to the left, with a fan tail"
+ ],
+ "dog": [
+  "a brown dog seen from the side, its whole body, standing, with floppy ears and its tail up"
+ ],
+ "slipper": [
+  "a pink slipper seen from above, its toe at the top"
+ ],
+ "spoon": [
+  "a grey spoon standing upright, seen from the front, its bowl at the top"
+ ]
+}

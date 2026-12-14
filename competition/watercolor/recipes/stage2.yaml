@@ -1,0 +1,64 @@
+# Inkling 2 Small paints in watercolor: Halo's offline GRPO (scripts/training/grpo/offline.py) for stages 2 and 3 of the
+# curriculum: one pass over a step's groups, 64 replies an optimizer step. The job script fills in the two paths.
+# Attention LoRA over the release's frozen quantized experts at expert parallelism 2, as the model trains in Halo.
+model_name_or_path: thinkingmachines/Inkling-2-Small
+model_revision: 885d78bfca61a7e9a498e33cfa7ad35850533b8c
+expert_parallel_size: 2
+expert_tensor_parallel_size: 1
+frozen_quantized_experts: true
+ep_lazy_loading: true
+lowp_precision: bf16
+merge_expert_lora_on_save: false
+save_sharded_ep: false
+pad_token: "<|endoftext|>"
+moe_balancing: none
+use_peft: true
+lora_r: 64
+lora_alpha: 128
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+reasoning_effort_field: reasoning_effort
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+remove_unused_columns: false
+
+# Offline GRPO on the model's own paintings: one row a prompt, its sampled replies and their rewards.
+dataset:
+- __DATASET__
+test_size: 0.03
+loss_type: dapo
+advantage_method: z_norm
+kl_beta: 0.0
+initial_min_log_prob: -0.5
+# The described request (stage 1's words and four examples, no picture) is 1,690 tokens for every reference
+# (WC_DRY=1 scripts/label_sample.py). A longer prompt than the cap is cut from the left without an error, which would
+# train on a request the model never saw: the cap must stay above the request (it was 640 for the short label request).
+max_prompt_length: 1792
+max_completion_length: 660
+# A row is one request and one painting: up to about 2,080 tokens. Stage 1's long recipe holds 4 rows of up to 2,474
+# tokens at a peak of 238.5 of a card's 267.7 GiB, so 8 such rows do not fit: 4 rows, 8 accumulation steps (the same
+# 32 rows a rank in an optimizer step as 8 x 4 before).
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 8
+num_train_epochs: 1
+optim: adamw_torch_fused
+learning_rate: 3.0e-05
+lr_scheduler_type: constant
+warmup_steps: 0
+weight_decay: 0.0
+max_grad_norm: 1.0
+seed: 42
+data_seed: 42
+eval_strategy: "no"
+generate_eval_examples: false
+save_strategy: epoch
+save_total_limit: 1
+output_dir: __OUTPUT__
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+dataset_num_proc: 1                    # rows are rendered and tokenized in the process where scripts/grpo_picture.py's changes live
+dataloader_drop_last: true

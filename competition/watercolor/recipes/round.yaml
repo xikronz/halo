@@ -1,0 +1,54 @@
+# Inkling 2 Small paints in watercolor: the recipe the base test loads the model with (no training step runs; the
+# dataset only feeds one warm-up forward) and for its training step. jobs/job_round.sh fills in the two paths.
+# Attention LoRA over the release's frozen quantized experts at expert parallelism 2, as the model trains in Halo.
+model_name_or_path: thinkingmachines/Inkling-2-Small
+model_revision: 885d78bfca61a7e9a498e33cfa7ad35850533b8c
+expert_parallel_size: 2
+expert_tensor_parallel_size: 1
+frozen_quantized_experts: true
+ep_lazy_loading: true
+lowp_precision: bf16
+merge_expert_lora_on_save: false
+save_sharded_ep: false
+pad_token: "<|endoftext|>"
+moe_balancing: none
+use_peft: true
+lora_r: 64
+lora_alpha: 128
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+assistant_message_template: "<|message_model|>"
+reasoning_effort_field: reasoning_effort
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+max_length: 1536
+train_on_completions_only: true
+remove_unused_columns: false
+
+dataset: __DATASET__
+per_device_train_batch_size: 8
+per_device_eval_batch_size: 8
+gradient_accumulation_steps: 1
+num_train_epochs: 3
+train_sampling_strategy: sequential      # rows are already in shuffled blocks of similar length (round_select.py)
+average_tokens_across_devices: true
+optim: adamw_torch_fused
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 3
+weight_decay: 0.0
+max_grad_norm: 1.0
+seed: 42
+data_seed: 42
+eval_strategy: steps
+eval_steps: 100000                      # no evaluation during a round's few steps; progress is the held-out drawings
+eval_on_start: false
+save_strategy: epoch
+save_total_limit: 1
+output_dir: __OUTPUT__
+logging_steps: 2
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2
+enable_efficiency_metrics: true
