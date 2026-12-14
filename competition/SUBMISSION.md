@@ -51,4 +51,4 @@ It needs 2 GPUs and was measured on B300. `none` scores the model as released.
 
 <!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
 
-- Rules read and accepted by: <!-- @github-handle, YYYY-MM-DD -->
+- Rules read and accepted by: @xikronz, 2026-12-14
