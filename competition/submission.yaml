@@ -54,7 +54,7 @@ base_commit: "f872dce7b4711790923f7981f4140d48be60b4d3"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
+  command: "bash competition/watercolor/run/eval.sh <adapter dir | none> <seed>"       # ONE command that reproduces your result
   config: ""        # path of the configuration it uses, if any
   gpus: 2           # GPUs it needs, 1 to 8, on one node
   hardware: "B300"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
@@ -108,12 +108,12 @@ finetune:
   checkpoint: "https://huggingface.co/xikron/inkling-2-small-multimedia"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
   recipe: "competition/watercolor/recipes/stage3b.yaml"            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
+  command: "bash competition/watercolor/run/stage3_round.sh <round folder> <round number> <start adapter> <judge spec.json> signed 2e-5 (one round of stage 3; as_run/ holds the job scripts of stages 1 and 2)"           # the training command you ran. Its seed goes in result.seed.
   dataset: ""           # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/watercolor/scripts"      # path of the code that generated it
   generated_with: ["OpenAI: gpt-6-sol"]    # models that generated the data, each as "<service>: <model>"
   eval_command: "bash competition/watercolor/run/eval.sh <adapter dir | none> <seed>"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  eval_data: "competition/watercolor/common.py (test_things with WC_TEST_SET=fresh: the 34 held-out QuickDraw things) and competition/watercolor/things_views.json (their request words)"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: "https://x.com/x1kron/status/2132365380706267155"              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
