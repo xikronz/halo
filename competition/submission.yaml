@@ -109,7 +109,7 @@ finetune:
                         # make it public for your final submission.
   recipe: "competition/watercolor/recipes/stage3b.yaml"            # path of the Halo config you trained with
   command: "bash competition/watercolor/run/stage3_round.sh <round folder> <round number> <start adapter> <judge spec.json> signed 2e-5 (one round of stage 3; as_run/ holds the job scripts of stages 1 and 2)"           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
+  dataset: "https://huggingface.co/datasets/xikron/inkling-2-small-multimedia-data"           # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/watercolor/scripts"      # path of the code that generated it
   generated_with: ["OpenAI: gpt-6-sol", "OpenAI: gpt-6.3-sol"]    # models that generated the data, each as "<service>: <model>"
   eval_command: "bash competition/watercolor/run/eval.sh <adapter dir | none> <seed>"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
